@@ -6,11 +6,12 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:40:22 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/09 11:58:22 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/09 13:07:45 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
+/*#include <stdio.h>
+#include <ctype.h>*/
 
 int ft_isalpha (char c)
 {
@@ -20,9 +21,9 @@ int ft_isalpha (char c)
 		return (0);
 }
 
-int main ()
+/*int main ()
 {
-	c = 'a';
-	ft_isalpha(c);
-	printf
-}
+	char c = 'a';
+	printf("%d", ft_isalpha(c));
+	printf("\n%d", isalpha(c));
+}*/
