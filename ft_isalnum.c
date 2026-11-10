@@ -3,15 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 16:11:35 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/09 16:14:40 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/10 09:54:48 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <ctype.h>
+/*#include <stdio.h>
+#include <ctype.h>*/
 
 int ft_isalnum (char c)
 {
@@ -20,3 +20,16 @@ int ft_isalnum (char c)
 	else
 		return (0);
 }
+
+/*int main()
+{
+	char a = 'A';
+	char b = 'a';
+	char c = '1';
+	char d = '-';
+
+	printf("%d", ft_isalnum(a));
+	printf("\n%d", ft_isalnum(b));
+	printf("\n%d", ft_isalnum(c));
+	printf("\n%d", ft_isalnum(d));
+}*/
