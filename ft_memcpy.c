@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:16:12 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 13:13:59 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/13 10:16:51 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@
 	return (dest);
  }
 
- int main()
+ /*int main()
  {
 	int a[] = {20, -5};
 	int b[] = {10, 2};
@@ -42,4 +42,4 @@
 	b[1] = 2;
 	ft_memcpy(b, a, sizeof(int)*2);
 	printf("\nb after ft_memcpy: %d", b[1]);
- }
+ }*/
