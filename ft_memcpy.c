@@ -6,13 +6,13 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:16:12 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/13 10:16:51 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/18 14:06:14 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
- void *ft_memcpy(void *dest, const void *src, size_t n)
+void *ft_memcpy(void *dest, const void *src, size_t n)
  {
 	char	*aux_dest;
 	char	*aux_src;

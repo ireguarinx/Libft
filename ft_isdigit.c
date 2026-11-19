@@ -6,14 +6,14 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:40:22 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 09:51:25 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/18 14:05:25 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stdio.h>
 #include <ctype.h>*/
 
-int ft_isalpha (char c)
+int ft_isdigit (char c)
 {
 	if (c>='0' && c<='9')
 		return (1);

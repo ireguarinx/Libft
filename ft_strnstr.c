@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 07:59:06 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/16 11:57:08 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:28:21 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@
 #include <string.h>
 #include <ctype.h>
 #include <unistd.h>
+#include "libft.h"
 
 char *ft_strnstr(const char *big, const char *little, size_t len)
 {
@@ -61,7 +62,7 @@ char *ft_strnstr(const char *big, const char *little, size_t len)
 
 int main ()
 {
-	char sentence [] = "testing string";
+	char sentence [] = "testing string hola culo";
 	char word [] = "string";
 
 	ft_putstr(ft_strnstr(sentence, word, 16));

@@ -6,14 +6,14 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:16:12 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/13 10:24:01 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/18 14:06:43 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 //#include "libft.h"
 
- void *ft_memmove(void *dest, const void *src, size_t n)
- {
+void *ft_memmove(void *dest, const void *src, size_t n)
+{
 	unsigned char	*aux_dest;
 	unsigned char	*aux_src;
 	size_t	i;
@@ -30,7 +30,7 @@
 			aux_dest[i]=aux_src[i];
 		return (dest);
 	}
- }
+}
 
 /*int main()
  {

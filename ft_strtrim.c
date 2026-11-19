@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:47 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/18 11:59:31 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/18 14:09:37 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,7 @@ char *ft_strtrim(char const *s1, char const *set)
 	str = NULL;
 }
 
-int main()
+/*int main()
 {
 	char s1[] = "777vegetta777";
 	char set[] = "777";
@@ -71,4 +71,4 @@ int main()
 	printf("%s", ft_strtrim(s1, set));
 
 	return 0;
-}
+}*/
