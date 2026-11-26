@@ -3,17 +3,17 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalpha.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:40:22 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/09 13:07:45 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/26 13:06:55 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stdio.h>
 #include <ctype.h>*/
 
-int ft_isalpha (char c)
+int ft_isalpha (int c)
 {
 	if ((c>='A' && c<='Z') || (c>='a' && c<='z'))
 		return (1);
@@ -26,4 +26,5 @@ int ft_isalpha (char c)
 	char c = 'a';
 	printf("%d", ft_isalpha(c));
 	printf("\n%d", isalpha(c));
+	printf("\n%d", ft_isalpha(-5));
 }*/

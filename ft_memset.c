@@ -3,23 +3,23 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:25:23 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 12:04:53 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/26 18:04:57 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-/*#include <stdio.h>
-#include <string.h>*/
+// #include <stdio.h>
+// #include <string.h>
 
 void *ft_memset (void *s, int c, size_t n)
 {
-	char	*aux_s;
+	unsigned char	*aux_s;
 	size_t	i;
 
 	i = 0;
-	aux_s = (char *)s;
+	aux_s = (unsigned char *)s;
 	while (i<n)
 	{
 		aux_s[i]=c;
@@ -28,18 +28,17 @@ void *ft_memset (void *s, int c, size_t n)
 	return (s);
 }
 
-/*int main()
-{
-	char str_a[] = "Viva 42";
-	int n = 10;
-	int arr[n];
+// int main()
+// {
+// 	char str_a[] = "Viva 42";
 
-	printf("Before memset: %s\n", str_a);
-	memset(str_a+5, '.', 2*sizeof(char));
+// 	printf("Before memset: %s\n", str_a);
+// 	memset(str_a+5, '.', 2*sizeof(char));
 
-	printf("After memset: %s\n", str_a);
+// 	printf("After memset: %s\n", str_a);
 
-	ft_memset(str_a+5, '.', 2*sizeof(char));
-	printf("After ft_memset: %s\n", str_a);
-	return (0);
-}*/
+// 	char str_b[] = "Viva 42";
+// 	ft_memset(str_b+5, '.', 2*sizeof(char));
+// 	printf("After ft_memset: %s\n", str_b);
+// 	return (0);
+// }

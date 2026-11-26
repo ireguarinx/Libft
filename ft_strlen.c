@@ -3,22 +3,21 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:17:00 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 10:24:24 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/26 17:55:44 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-/*#include <stdio.h>
-#include <string.h>*/
+#include "libft.h"
 
-int ft_strlen (char *str)
+size_t ft_strlen(const char *s)
 {
-	int i;
+	size_t i;
 
 	i = 0;
-	while (str[i]!='\0')
+	while (s[i]!='\0')
 	{
 		i++;
 	}
@@ -29,6 +28,6 @@ int ft_strlen (char *str)
 {
 	char str[] = "Hello World";
 
-	printf("%d", ft_strlen(str));
+	printf("%zu", ft_strlen(str));
 	return 0;
 }*/

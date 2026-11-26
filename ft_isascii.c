@@ -3,19 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:02:48 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 10:14:09 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/11/26 17:46:46 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stdio.h>
 #include <ctype.h>*/
 
-int ft_isascii (char c)
+int ft_isascii (int c)
 {
-	if (c >= 1 && c <= 127)
+	if (c >=0 && c <= 127)
 		return (1);
 	else
 		return (0);
