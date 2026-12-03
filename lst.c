@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   lst.c                                              :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 17:14:46 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/03 17:08:18 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/03 17:21:02 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,8 +102,15 @@ void ft_lstiter(t_list *lst, void (*f)(void *))
 
 t_list *ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
-	t_list new = malloc(sizeof(lst));
-	while()
+	t_list *new = malloc(sizeof(lst));
+	while(lst)
+	{
+		t_list *node = ft_lstnew(f(lst->content));
+		ft_lstadd_back(new, node);
+		lst=lst->next;
+	}
+
+	return (new);	
 }
 
 int main()
