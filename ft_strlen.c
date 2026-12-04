@@ -6,18 +6,18 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:17:00 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/26 17:55:44 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:37:24 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
-	while (s[i]!='\0')
+	while (s[i] != '\0')
 	{
 		i++;
 	}

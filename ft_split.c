@@ -3,18 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:43:08 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/20 15:56:46 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:22:19 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int		ft_countwords(char const *str, char c)
+static int	ft_countwords(char const *str, char c)
 {
-	int count;
+	int	count;
 	int	i;
 
 	i = 0;
@@ -31,54 +31,60 @@ static int		ft_countwords(char const *str, char c)
 	return (count);
 }
 
-static int ft_lenpos (char const *s, char c, int pos)
+static int	ft_lenpos(char const *s, char c, int pos)
 {
-	int i = 0;
-	int p = 0;
-	int len = 0;
+	int	i;
+	int	p;
+	int	len;
 
+	i = 0;
+	p = 0;
+	len = 0;
 	while (p != pos)
 	{
-		if (s[i] == c && s[i+1] != c)
+		if (s[i] == c && s[i + 1] != c)
 		{
 			p++;
 		}
 		i++;
 	}
-
 	while (s[i] != c && s[i] != '\0')
 	{
 		len++;
 		i++;
 	}
-
-	return(len);
+	return (len);
 }
 
-char **ft_split(char const *s, char c)
+char	**ft_split(char const *s, char c)
 {
-	int i = 0;
-	int j = 0;
-	int n = 0;
-	char *str = (char *)s;
-	int p = 0;
-	int h = 0;
+	int		i;
+	int		j;
+	int		n;
+	char	*str;
+	int		p;
+	int		h;
+	int		count;
+	char	**split;
 
-	int count = ft_countwords(s, c);
-	
-	char **split = malloc(sizeof(char *) * count);
-
+	i = 0;
+	j = 0;
+	n = 0;
+	p = 0;
+	h = 0;
+	*str = (char *)s;
+	count = ft_countwords(s, c);
+	**split = malloc(sizeof(char *) * count);
 	while(p < count)
 	{
 		split[p] = malloc(sizeof(str[0]) * ft_lenpos(s, c, p));
 		p++;
 	}
-	
 	while (str[h] != '\0')
 	{
 		while (str[h] != c && str[h] != '\0')
 		{
-		split[i][j] = str[n];
+		split[i][j] = str[h];
 		j++;
 		n++;
 		h++;
@@ -92,7 +98,7 @@ char **ft_split(char const *s, char c)
 	return(split);
 }
 
-/*int main()
+int main()
 {
 	char s[] = "aa bb";
 	char c = ' ';
@@ -110,4 +116,4 @@ char **ft_split(char const *s, char c)
 		i++;
 	}
 	free(split);
-}*/
+}

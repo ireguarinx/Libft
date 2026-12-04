@@ -3,33 +3,33 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcat.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 11:25:27 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/13 12:55:46 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:34:47 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t ft_strlcat(char *dst, const char *src, size_t size)
+size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
-	size_t i;
-	size_t j;
-	size_t len;
+	size_t	i;
+	size_t	j;
+	size_t	len;
 
 	i = 0;
 	j = 0;
-	while(dst[i]!='\0')
+	while (dst[i] != '\0')
 		i++;
-	while(src[j] != '\0' && j != size)
+	while (src[j] != '\0' && j != size)
 	{
 		dst[i] = src[j];
 		i++;
 		j++;
 	}
 	len = strlen(dst);
-	return(len);
+	return (len);
 }
 /*int main()
 {

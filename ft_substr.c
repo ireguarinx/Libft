@@ -3,41 +3,40 @@
 /*                                                        :::      ::::::::   */
 /*   ft_substr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:43:02 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/16 20:32:57 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:49:45 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-	size_t i = 0;
-	size_t j = 0;
+	size_t	i;
+	size_t	j;
+	char	*substr;
+	char	letter;
 
-	char *substr = malloc(len*1);
-	char letter = (char) start;
-
+	i = 0;
+	j = 0;
+	*substr = malloc (len * 1);
+	letter = (char) start;
 	if (substr == NULL)
-		return("Memory allocation failed!");
-
+		return ("Memory allocation failed!");
 	while (s[i] != '\0' && s[i] != letter)
 	{
 		i++;
 	}
-	
-	while(j <= len)
+	while (j <= len)
 	{
-		substr[j]=s[i];
+		substr[j] = s[i];
 		j++;
 		i++;
 	}
-	
-	return(substr);
-
-	free(substr);
+	return (substr);
+	free (substr);
 	substr = NULL;
 }
 

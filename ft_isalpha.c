@@ -6,16 +6,16 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 11:40:22 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/26 13:06:55 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 10:25:38 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stdio.h>
 #include <ctype.h>*/
 
-int ft_isalpha (int c)
+int	ft_isalpha(int c)
 {
-	if ((c>='A' && c<='Z') || (c>='a' && c<='z'))
+	if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'))
 		return (1);
 	else
 		return (0);

@@ -6,16 +6,16 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:02:48 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/26 17:46:46 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 10:26:08 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 /*#include <stdio.h>
 #include <ctype.h>*/
 
-int ft_isascii (int c)
+int	ft_isascii(int c)
 {
-	if (c >=0 && c <= 127)
+	if (c >= 0 && c <= 127)
 		return (1);
 	else
 		return (0);

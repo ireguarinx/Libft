@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:00:28 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/10 12:15:57 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 10:17:44 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,14 @@
 #include <strings.h>
 #include <stdlib.h>*/
 
-void ft_bzero(void *s, size_t n)
+void	ft_bzero(void *s, size_t n)
 {
 	size_t	i;
-	char *aux_s;
+	char	*aux_s;
 
-	aux_s=(char *)s;
+	aux_s = (char *)s;
 	i = 0;
-	while (i<n)
+	while (i < n)
 	{
 		aux_s[i] = '\0';
 		i++;

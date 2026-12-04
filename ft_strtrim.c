@@ -3,34 +3,36 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strtrim.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:47 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/18 14:09:37 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:45:45 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strtrim(char const *s1, char const *set)
+char	*ft_strtrim(char const *s1, char const *set)
 {
-	size_t i = 0;
-	size_t j = 0;
-	size_t m = 0;
-	size_t n;
-	size_t a;
-	
+	size_t	i;
+	size_t	j;
+	size_t	m;
+	size_t	n;
+	size_t	a;
+	char *str;
+
+	i = 0;
+	j = 0;
+	m = 0;
 	while (set[i] != '\0')
 	{
 		i++;
 	}
-
 	while (s1[j] != '\0')
 	{
 		j++;
 	}
-
-	char *str = malloc(j*1);
+	*str = malloc(j*1);
 	
 	while (s1[m] == set[m])
 	{

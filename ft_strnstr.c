@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strnstr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 07:59:06 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/18 19:28:21 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:41:03 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,19 +19,20 @@
 #include <unistd.h>
 #include "libft.h"
 
-char *ft_strnstr(const char *big, const char *little, size_t len)
+char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-	size_t i;
-	int n;
-	int m;
-	int k;
+	size_t	i;
+	int		n;
+	int		m;
+	int		k;
+	char *aux_big;
+	char *aux_little;
 
 	i = 0;
 	n = 0;
 	k = 0;
-
-	char *aux_big = (char *)big;
-	char *aux_little = (char *)little;
+	*aux_big = (char *)big;
+	*aux_little = (char *)little;
 	
 	if (big[i] == '\0')
 		return (&aux_big[0]);

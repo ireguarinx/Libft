@@ -3,21 +3,24 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 14:01:59 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/13 15:31:07 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:27:24 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 //#include "libft.h"
 
-char *ft_strchr(const char *s, int c)
+char	*ft_strchr(const char *s, int c)
 {
-	int i = 0;
-	char u = (char)c;
-	char *str = (char *)s;
-	
+	int		i;
+	char	u;
+	char	*str;
+
+	i = 0;
+	u = (char)c;
+	*str = (char *)s;
 	while (str[i] != u && str[i] != '\0')
 		i++;
 	if (str[i] == u)

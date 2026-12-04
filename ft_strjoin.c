@@ -3,37 +3,38 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strjoin.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:34:57 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/16 20:52:17 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/04 11:33:37 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_strjoin(char const *s1, char const *s2)
+char	*ft_strjoin(char const *s1, char const *s2)
 {
-	size_t i = 0;
-	size_t j = 0;
-	size_t k = 0;
-	size_t h = 0;
-	size_t n;
-	
+	size_t	i;
+	size_t	j;
+	size_t	k;
+	size_t	h;
+	size_t	n;
+	char	*str;
+
+	i = 0;
+	j = 0;
+	k = 0;
+	h = 0;
 	while (s2[i] != '\0')
 	{
 		i++;
 	}
-
 	while (s1[j] != '\0')
 	{
 		j++;
 	}
-
-	n = i+j;
-
-	char *str = malloc(n*1);
-
+	n = i + j;
+	*str = malloc(n*1);
 	if (str == NULL)
 		return ("Error");
 
