@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:25:45 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:31:15 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/08 14:43:47 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,31 +14,34 @@
 
 char	*ft_strdup(const char *s)
 {
-	int		i;
-	int		j;
+	size_t		i;
+	size_t		j;
 	char	*copy;
 
 	i = 0;
 	j = 0;
 	while (s[i] != '\0')
 		i++;
-	*copy = malloc((i + 1) * 1);
+	copy = malloc((i + 1) * 1);
+	if (copy == NULL)
+		return (NULL);
 	while (s[j] != '\0')
 	{
 		copy[j] = s[j];
 		j++;
 	}
+	copy[j] = '\0';
 	return (copy);
 }
 
-/*int main()
-{
-    char source[] = "GeeksForGeeks";
+// int main()
+// {
+//     char source[] = "GeeksForGeeks";
 
-    char* target = ft_strdup(source); 
+//     char* target = ft_strdup(source); 
 
-    printf("%s", target);
-	free(target);
-	target = NULL;
-    return 0;
-}*/
+//     printf("%s", target);
+// 	free(target);
+// 	target = NULL;
+//     return 0;
+// }

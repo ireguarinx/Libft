@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_calloc.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 10:12:41 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 16:57:33 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/08 11:34:00 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,23 +29,23 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	return (&array[0]);
 }
 
-int main()
-{
-	// Allocate memory for a number of items
-	int numItems = 10;
-	int *myArray = ft_calloc(numItems, sizeof(int));
+// int main()
+// {
+// 	// Allocate memory for a number of items
+// 	int numItems = 10;
+// 	int *myArray = ft_calloc(numItems, sizeof(int));
 
-	// Write into the memory
-	for(int i = 0; i < numItems; i++) {
-	myArray[i] = i + 1;
-	}
+// 	// Write into the memory
+// 	for(int i = 0; i < numItems; i++) {
+// 	myArray[i] = i + 1;
+// 	}
 
-	// Display the contents of the memory
-	for(int i = 0; i < numItems; i++) {
-	printf("%d ", myArray[i]);
-	}
+// 	// Display the contents of the memory
+// 	for(int i = 0; i < numItems; i++) {
+// 	printf("%d ", myArray[i]);
+// 	}
 
-	// Free the memory
-	free(myArray);
-	myArray = NULL;
-}
+// 	// Free the memory
+// 	free(myArray);
+// 	myArray = NULL;
+// }

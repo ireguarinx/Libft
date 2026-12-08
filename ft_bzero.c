@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:00:28 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 10:17:44 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/08 14:11:28 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-/*#include <stdio.h>
+#include <stdio.h>
 #include <strings.h>
-#include <stdlib.h>*/
+#include <stdlib.h>
 
 void	ft_bzero(void *s, size_t n)
 {
