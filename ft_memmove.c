@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:16:12 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:05:49 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:30:17 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include "libft.h"
+#include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {

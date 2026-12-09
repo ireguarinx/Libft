@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 07:41:02 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:04:02 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:17:50 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include "libft.h"
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
@@ -18,8 +18,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	unsigned char	*two;
 	size_t			i;
 
-	*one = (unsigned char *)s1;
-	*two = (unsigned char *)s2;
+	one = (unsigned char *)s1;
+	two = (unsigned char *)s2;
 	i = 0;
 	while (one[i] == two[i] && i <= n)
 	{

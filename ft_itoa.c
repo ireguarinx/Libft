@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:58:18 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/08 14:17:44 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/09 17:32:10 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ char	*ft_itoa(int n)
 		n = n / 10;
 		i++;
 	}
-	*str = malloc(1 * i);
+	str = malloc(1 * i);
 	while (num >= 1)
 	{
 		rem = num % 10;
@@ -37,9 +37,9 @@ char	*ft_itoa(int n)
 	return (str);
 }
 
-/*int main()
-{
-	int n = 123;
-	printf("%s", ft_itoa(n));
-	return (0);
-}*/
+// int main()
+// {
+// 	int n = 123;
+// 	printf("%s", ft_itoa(n));
+// 	return (0);
+// }

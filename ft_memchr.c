@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memchr.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:30:39 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:02:17 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:17:10 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	*ft_memchr(const void *s, int c, size_t n)
 
 	i = 0;
 	u = (unsigned char)c;
-	*str = (char *)s;
+	str = (char *)s;
 	while (str[i] != u && i < n)
 		i++;
 	if (str[i] == u)

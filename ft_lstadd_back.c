@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 12:00:20 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 12:01:32 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:15:39 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
