@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:17:00 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 19:03:53 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:26:44 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	ft_strlen(const char *s)
+size_t	ft_strlen(char const *s)
 {
 	size_t	i;
 

@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:10:41 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:43:14 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:28:37 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_strrchr(const char *s, int c)
 
 	i = 0;
 	u = (char)c;
-	*str = (char *)s;
+	str = (char *)s;
 	len = strlen(str);
 	while (str[len - 1 - i] != u && (len - 1 - i) >= 0)
 		i++;

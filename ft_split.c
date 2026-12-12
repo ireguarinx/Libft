@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:43:08 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 18:43:09 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:00:01 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,64 +56,62 @@ static int	ft_lenpos(char const *s, char c, int pos)
 	return (len);
 }
 
-char	**ft_split(char const *s, char c)
+static void	meanwhile(char *str, char c, char **split)
 {
-	int		i;
-	int		j;
-	int		n;
-	char	*str;
-	int		p;
-	int		h;
-	int		count;
-	char	**split;
+	int	h;
+	int	i;
+	int	j;
 
+	h = 0;
 	i = 0;
 	j = 0;
-	n = 0;
-	p = 0;
-	h = 0;
-	*str = (char *)s;
-	count = ft_countwords(s, c);
-	**split = malloc(sizeof(char *) * count);
-	while(p < count)
-	{
-		split[p] = malloc(sizeof(str[0]) * ft_lenpos(s, c, p));
-		p++;
-	}
 	while (str[h] != '\0')
 	{
 		while (str[h] != c && str[h] != '\0')
 		{
-		split[i][j] = str[h];
-		j++;
-		n++;
-		h++;
+			split[i][j] = str[h];
+			j++;
+			h++;
 		}
 		j = 0;
 		h++;
 		i++;
-		n++;
 	}
-
-	return(split);
 }
 
-int main()
+char	**ft_split(char const *s, char c)
 {
-	char s[] = "aa bb";
-	char c = ' ';
-	int i;
-	
-	char **split = ft_split(s, c);
-	
-	printf("%s\n", split[0]);
-	printf("%s\n", split[1]);
+	char	*str;
+	int		p;
+	int		count;
+	char	**split;
 
-	i = 0;
-	while (split[i] != NULL)
+	p = 0;
+	str = (char *)s;
+	count = ft_countwords(s, c);
+	split = malloc(sizeof(*str) * count);
+	while (p < count)
 	{
-		free(split[i]);
-		i++;
+		split[p] = malloc(sizeof(str[0]) * ft_lenpos(s, c, p));
+		p++;
 	}
-	free(split);
+	meanwhile(str, c, split);
+	return (split);
 }
+
+// int main()
+// {
+// 	char s[] = "aa bb";
+// 	char c = ' ';
+// 	int i;
+// 	char **split = ft_split(s, c);
+// 	printf("%s\n", split[0]);
+// 	printf("%s\n", split[1]);
+// 	i = 0;
+// 	while (split[i] != NULL)
+// 	{
+// 		free(split[i]);
+// 		i++;
+// 	}
+// 	free(split);
+// }

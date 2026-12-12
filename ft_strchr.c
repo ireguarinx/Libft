@@ -6,11 +6,11 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 14:01:59 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:27:24 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:24:08 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include "libft.h"
+#include "libft.h"
 
 char	*ft_strchr(const char *s, int c)
 {
@@ -20,7 +20,7 @@ char	*ft_strchr(const char *s, int c)
 
 	i = 0;
 	u = (char)c;
-	*str = (char *)s;
+	str = (char *)s;
 	while (str[i] != u && str[i] != '\0')
 		i++;
 	if (str[i] == u)

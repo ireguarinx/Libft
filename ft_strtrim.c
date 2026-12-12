@@ -6,63 +6,47 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 20:52:47 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:45:45 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:12:23 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
+static int	samechar(char const *s1, char const *set)
+{
+	int	i;
+
+	while (s1[i] == set[i])
+		i++;
+	return (i);
+}
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	size_t	i;
 	size_t	j;
 	size_t	m;
-	size_t	n;
 	size_t	a;
-	char *str;
+	char	*str;
 
-	i = 0;
-	j = 0;
-	m = 0;
-	while (set[i] != '\0')
+	i = ft_strlen(set);
+	j = ft_strlen(s1);
+	str = malloc (j * 1);
+	m = samechar(s1, set);
+	a = i + 1;
+	while (s1[j--] == set[i] && a != 0)
 	{
-		i++;
-	}
-	while (s1[j] != '\0')
-	{
-		j++;
-	}
-	*str = malloc(j*1);
-	
-	while (s1[m] == set[m])
-	{
-		m++;
-	}
-
-	n = i;
-	a = i+1;
-	
-	while (s1[j] == set[i] && a != 0)
-	{
-		j--;
-		
-		if (i!=0)
+		if (i != 0)
 			i--;
 		a--;
 	}
-
-	while (m != j+1)
+	while (m != j + 1)
 	{
 		str[i] = s1[m];
 		m++;
 		i++;
 	}
-	
-	return(str);
-
-	free(str);
-
-	str = NULL;
+	return (str);
 }
 
 /*int main()

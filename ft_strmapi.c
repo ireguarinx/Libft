@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strmapi.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:55:46 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 18:03:10 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:27:39 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,9 +20,9 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	char	*new;
 
 	i = 0;
-	*copy = (char *)s;
+	copy = (char *)s;
 	len = ft_strlen(copy);
-	*new = malloc(sizeof(char) * (len + 1));
+	new = malloc(sizeof(char) * (len + 1));
 	while (s[i] != '\0')
 	{
 		new[i] = f(i, copy[i]);

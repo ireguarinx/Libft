@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 12:02:31 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 17:59:50 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:54:07 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,11 @@
 
 void	ft_lstclear(t_list **lst, void (*del)(void*))
 {
+	t_list	*aux;
+
 	while (*lst)
 	{
-		t_list	*aux = (*lst) -> next;
+		aux = (*lst)->next;
 		ft_lstdelone(*lst, del);
 		*lst = aux;
 	}

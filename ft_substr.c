@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:43:02 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:49:45 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:29:46 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 
 	i = 0;
 	j = 0;
-	*substr = malloc (len * 1);
+	substr = malloc (len * 1);
 	letter = (char) start;
 	if (substr == NULL)
 		return ("Memory allocation failed!");
@@ -36,8 +36,6 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		i++;
 	}
 	return (substr);
-	free (substr);
-	substr = NULL;
 }
 
 /*int main()

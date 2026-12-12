@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strdup.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:25:45 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/08 14:43:47 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:12:49 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ char	*ft_strdup(const char *s)
 {
 	size_t		i;
 	size_t		j;
-	char	*copy;
+	char		*copy;
 
 	i = 0;
 	j = 0;
