@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:43:02 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 15:29:46 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:18:36 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,35 +15,34 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	size_t	i;
-	size_t	j;
-	char	*substr;
-	char	letter;
+	size_t	s_len;
+	char	*str;
 
+	if (s == NULL)
+		return (NULL);
+	s_len = ft_strlen(s);
+	if (start >= s_len)
+		return (ft_calloc(1, sizeof(char)));
+	if (len > s_len - start)
+		len = s_len - start;
+	str = ft_calloc(len + 1, sizeof(char));
+	if (str == NULL)
+		return (NULL);
 	i = 0;
-	j = 0;
-	substr = malloc (len * 1);
-	letter = (char) start;
-	if (substr == NULL)
-		return ("Memory allocation failed!");
-	while (s[i] != '\0' && s[i] != letter)
+	while (i < len)
 	{
+		str[i] = s[start + i];
 		i++;
 	}
-	while (j <= len)
-	{
-		substr[j] = s[i];
-		j++;
-		i++;
-	}
-	return (substr);
+	return (str);
 }
 
-/*int main()
-{
-	char str[] = "viva Daddy Yankee";
-	char *result = ft_substr(str, 'D', 5);
+// int main()
+// {
+// 	char str[] = "viva Daddy Yankee";
+// 	char *result = ft_substr(str, 6, 5);
 
-	printf("%s", result);
+// 	printf("%s", result);
 
-	return(0);
-}*/
+// 	return(0);
+// }

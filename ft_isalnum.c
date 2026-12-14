@@ -6,12 +6,11 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 16:11:35 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 10:23:48 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 18:20:03 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-/*#include <stdio.h>
-#include <ctype.h>*/
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {

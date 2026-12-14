@@ -3,100 +3,49 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:09:08 by iguarino          #+#    #+#             */
-/*   Updated: 2026/11/18 14:08:49 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 18:30:27 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include "libft.h"
+#include "libft.h"
 
-int	ft_strcmp(char *s1, char *s2, unsigned int n)
+int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
-	unsigned int	i;
-	int				reminder;
-	int				division;
+	size_t			i;
+	unsigned char	*a;
+	unsigned char	*b;
 
+	a = (unsigned char *)s1;
+	b = (unsigned char *)s2;
 	i = 0;
-	while (i < n)
+	while (i < n && (a[i] || b[i]))
 	{
+		if (a[i] != b[i])
+			return (a[i] - b[i]);
 		i++;
-		reminder = s1 [i] % s2 [i];
-		division = s1 [i] / s2 [i];
-		if (s1[i] != s2[i])
-		{
-			if (division >= 1 && reminder != 0)
-				return (1);
-			else if (division < 1 && reminder != 0)
-				return (-1);
-			else
-				return (0);
-		}
 	}
-	return (2);
+	return (0);
 }
 
-/*int main()
-{
-	char s1 [] = "ABCD";
-	char s2 [] = "ABCE";
-	char z1 [] = "ABCDE";
-	char z2 [] = "ABDDF";
-	char x1 [] = "ABC";
-	char x2 [] = "AB";
-	int result;
-
-	result = ft_strcmp(s1, s2, 3);
-
-	if (result > 0)
-	{
-		printf("%s is greater than %s\n", s1, s2);
-	}
-
-	if (result < 0)
-	{
-		printf("%s is greater than %s\n", s2, s1);
-	}
-
-	if (result == 0)
-	{
-		printf("%s is equal to %s\n", s1, s2);
-	}
-
-	result = ft_strcmp(z1, z2, 3);
-
-	if (result > 0)
-	{
-		printf("%s is greater than %s\n", z1, z2);
-	}
-
-	if (result < 0)
-	{
-		printf("%s is greater than %s\n", z2, z1);
-	}
-
-	if (result == 0)
-	{
-		printf("%s is equal to %s\n", z1, z2);
-	}
-
-	result = ft_strcmp(x1, x2, 3);
-
-	if (result > 0)
-	{
-		printf("%s is greater than %s\n", x1, x2);
-	}
-
-	if (result < 0)
-	{
-		printf("%s is greater than %s\n", x2, x1);
-	}
-
-	if (result == 0)
-	{
-		printf("%s is equal to %s\n", x1, x2);
-	}
-
-	return 0;
-}*/
+// int main()
+// {
+// 	char s1 [] = "t";
+// 	char s2 [] = " ";
+// 	int result = ft_strncmp(s1, s2, 3);
+// 	if (result > 0)
+// 	{
+// 		printf("%s is greater than %s\n", s1, s2);
+// 	}
+// 	if (result < 0)
+// 	{
+// 		printf("%s is greater than %s\n", s2, s1);
+// 	}
+// 	if (result == 0)
+// 	{
+// 		printf("%s is equal to %s\n", s1, s2);
+// 	}
+// 	return 0;
+// }

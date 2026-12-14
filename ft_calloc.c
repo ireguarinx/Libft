@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_calloc.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 10:12:41 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/08 11:34:00 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/13 11:49:00 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,15 +18,17 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	char	*array;
 
 	i = 0;
+	if (nmemb != 0 && size > (size_t)-1 / nmemb)
+		return (NULL);
 	array = malloc(nmemb * size);
 	if (array == NULL)
 		return (NULL);
-	while (i < (nmemb * size))
+	while (i < nmemb * size)
 	{
 		array[i] = '\0';
 		i++;
 	}
-	return (&array[0]);
+	return (array);
 }
 
 // int main()

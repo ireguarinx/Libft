@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 11:25:27 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:34:47 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/12 21:43:21 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,31 +16,33 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	i;
 	size_t	j;
-	size_t	len;
+	size_t	k;
 
-	i = 0;
+	i = ft_strlen(dst);
 	j = 0;
-	while (dst[i] != '\0')
-		i++;
-	while (src[j] != '\0' && j != size)
+	k = i;
+	if (size <= ft_strlen(dst))
+		return (size + ft_strlen(src));
+	while (i < size - 1 && src[j])
 	{
 		dst[i] = src[j];
 		i++;
 		j++;
 	}
-	len = strlen(dst);
-	return (len);
+	dst[i] = '\0';;
+	return (k + ft_strlen(src));
 }
-/*int main()
-{
-	// char one[] = "Hello";
-	// char two[] = "world";
+// int main()
+// {
+// 	char one[] = "Hello ";
+// 	char two[] = "world";
 
-	// strlcat(one, two, sizeof(char)*3);
+// 	ft_strlcat(one, two, (sizeof(one)));
+// 	printf("%s", one);
 	
-	char uno[] = "Hello";
-	char dos[] = " world";
+// 	char uno[] = "Hello";
+// 	char dos[] = " world";
 
-	ft_strlcat(uno, dos, 6);
-	printf("%s", uno);
-}*/
+// 	ft_strlcat(uno, dos, (sizeof(uno)+sizeof(dos)));
+// 	printf("\n%s", uno);
+// }
