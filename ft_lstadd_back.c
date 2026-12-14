@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 12:00:20 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 18:15:39 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:41:58 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,15 @@
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
-	t_list	*end;
+	t_list	*last;
 
-	end = ft_lstlast(*lst);
-	if (*lst == NULL)
-		*lst = new;
-	else
+	if (!lst || !new)
+		return ;
+	if (!*lst)
 	{
-		new -> next = NULL;
-		end -> next = new;
+		*lst = new;
+		return ;
 	}
+	last = ft_lstlast(*lst);
+	last->next = new;
 }

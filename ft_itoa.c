@@ -6,23 +6,27 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:58:18 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/13 20:10:22 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:49:01 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static char *ft_writen (int m, char *str, int i, int n)
+static char	*ft_writen(char *str, int i, long n)
 {
-	int	num;
-	int	rem;
-	
-	num = m;
+	long	num;
+	long	rem;
+
+	num = n;
+	if (num < 0)
+		num = num * (-1);
 	if (n < 0)
 	{
-		str[i - 1] = '-';
+		str[0] = '-';
 		i++;
 	}
+	if (num == 0)
+		str[0] = '0';
 	while (num >= 1)
 	{
 		rem = num % 10;
@@ -35,27 +39,30 @@ static char *ft_writen (int m, char *str, int i, int n)
 
 char	*ft_itoa(int n)
 {
-	int		i;
-	int		m;
+	long	i;
+	long	m;
 	char	*str;
 
+	m = n;
 	if (n < 0)
-		m = n * (-1);
+		m = m * (-1);
 	else
 		m = n;
 	i = 0;
 	if (m == 0)
-		return ("0");
-	
+		i++;
 	while (m >= 1)
 	{
 		m = m / 10;
 		i++;
 	}
-	str = malloc(1 * i);
+	if (n >= 0)
+		str = ft_calloc(i + 1, sizeof(char));
+	else
+		str = ft_calloc(i + 2, sizeof(char));
 	if (str == NULL)
 		return (NULL);
-	return (ft_writen(m, str, i, n));
+	return (ft_writen(str, i, n));
 }
 
 // int main()

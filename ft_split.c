@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:43:08 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/13 19:58:05 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:47:34 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ static int	ft_countwords(char const *str, char c)
 	count = 0;
 	while (str[i])
 	{
-		while (str[i] == c) 
+		while (str[i] == c)
 			i++;
 		if (str[i] != c && str[i] != '\0')
 			count++;

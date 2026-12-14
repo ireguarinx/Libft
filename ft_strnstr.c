@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 07:59:06 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/13 11:47:07 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 13:45:51 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ static char	*loop(char *aux_big, char *aux_little, size_t i, size_t len)
 {
 	int	k;
 	int	m;
-	int fail;
+	int	fail;
 
 	k = 0;
 	fail = 0;
@@ -41,7 +41,7 @@ static char	*loop(char *aux_big, char *aux_little, size_t i, size_t len)
 	return (NULL);
 }
 
-char	*ft_strnstr	(const char *haystack, const char *needle, size_t len)
+char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 {
 	size_t	i;
 	char	*aux_big;
@@ -55,7 +55,7 @@ char	*ft_strnstr	(const char *haystack, const char *needle, size_t len)
 	else if (haystack[i] == '\0')
 		return (NULL);
 	else if (needle[i] == '\0')
-		return(&aux_big[0]);
+		return (&aux_big[0]);
 	return (loop(aux_big, aux_little, i, len));
 }
 
