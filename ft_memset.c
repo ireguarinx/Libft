@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:25:23 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 18:30:40 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:33 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,18 +26,3 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-
-// int main()
-// {
-// 	char str_a[] = "Viva 42";
-
-// 	printf("Before memset: %s\n", str_a);
-// 	memset(str_a+5, '.', 2*sizeof(char));
-
-// 	printf("After memset: %s\n", str_a);
-
-// 	char str_b[] = "Viva 42";
-// 	ft_memset(str_b+5, '.', 2*sizeof(char));
-// 	printf("After ft_memset: %s\n", str_b);
-// 	return (0);
-// }

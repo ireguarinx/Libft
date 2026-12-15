@@ -1,4 +1,4 @@
-*Este proyecto ha sido creado como parte del currículo de 42 por <login>.*
+*Este proyecto ha sido creado como parte del currículo de 42 por <iguarino>.*
 
 # Libft 🚀
 
@@ -55,7 +55,7 @@ Todos los archivos están en la raíz del repositorio:
 Clona el repositorio y compila desde la raíz:
 
 ```bash
-git clone <url-del-repositorio> libft
+git clone <https://github.com/ireguarinx/Libft.git> libft
 cd libft
 make
 ```
@@ -121,36 +121,6 @@ Mundo
 Un archivo *Makefile* determina qué partes de un programa deben compilarse con make y le manda los comandos para hacerlo. Es decir, sirve para compilar un proyecto automáticamente en lugar de hacerlo de forma manual.
 
 ## Documentación de la librería
-
-Haz clic en cada función para ir a su explicación.
-
-| Funciones de libc | Funciones adicionales | Parte bonus | Funciones personales |
-|:---:|:---:|:---:|:---:|
-| [ft_isalpha](#ft_isalpha) | [ft_substr](#ft_substr) | [ft_lstnew](#ft_lstnew) | [ft_islower](#ft_islower) |
-| [ft_isdigit](#ft_isdigit) | [ft_strjoin](#ft_strjoin) | [ft_lstadd_front](#ft_lstadd_front) | [ft_isupper](#ft_isupper) |
-| [ft_isalnum](#ft_isalnum) | [ft_strtrim](#ft_strtrim) | [ft_lstsize](#ft_lstsize) | [ft_isspace](#ft_isspace) |
-| [ft_isascii](#ft_isascii) | [ft_split](#ft_split) | [ft_lstlast](#ft_lstlast) | |
-| [ft_isprint](#ft_isprint) | [ft_itoa](#ft_itoa) | [ft_lstadd_back](#ft_lstadd_back) | |
-| [ft_strlen](#ft_strlen) | [ft_strmapi](#ft_strmapi) | [ft_lstdelone](#ft_lstdelone) | |
-| [ft_memset](#ft_memset) | [ft_striteri](#ft_striteri) | [ft_lstclear](#ft_lstclear) | |
-| [ft_bzero](#ft_bzero) | [ft_putchar_fd](#ft_putchar_fd) | [ft_lstiter](#ft_lstiter) | |
-| [ft_memcpy](#ft_memcpy) | [ft_putstr_fd](#ft_putstr_fd) | [ft_lstmap](#ft_lstmap) | |
-| [ft_memmove](#ft_memmove) | [ft_putendl_fd](#ft_putendl_fd) | | |
-| [ft_strlcpy](#ft_strlcpy) | [ft_putnbr_fd](#ft_putnbr_fd) | | |
-| [ft_strlcat](#ft_strlcat) | | | |
-| [ft_toupper](#ft_toupper) | | | |
-| [ft_tolower](#ft_tolower) | | | |
-| [ft_strchr](#ft_strchr) | | | |
-| [ft_strrchr](#ft_strrchr) | | | |
-| [ft_strncmp](#ft_strncmp) | | | |
-| [ft_memchr](#ft_memchr) | | | |
-| [ft_memcmp](#ft_memcmp) | | | |
-| [ft_strnstr](#ft_strnstr) | | | |
-| [ft_atoi](#ft_atoi) | | | |
-| [ft_calloc](#ft_calloc) | | | |
-| [ft_strdup](#ft_strdup) | | | |
-
----
 
 ### Parte 1: Funciones de libc
 

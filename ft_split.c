@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 13:43:08 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 13:47:34 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:55 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,6 +91,8 @@ char	**ft_split(char const *s, char c)
 	int		count;
 	char	**split;
 
+	if (!s)
+		return (NULL);
 	p = 0;
 	str = (char *)s;
 	count = ft_countwords(s, c);
@@ -112,20 +114,3 @@ char	**ft_split(char const *s, char c)
 	ft_meanwhile(str, c, split, count);
 	return (split);
 }
-
-// int main()
-// {
-// 	char s[] = "aa bb";
-// 	char c = ' ';
-// 	int i;
-// 	char **split = ft_split(s, c);
-// 	printf("%s\n", split[0]);
-// 	printf("%s\n", split[1]);
-// 	i = 0;
-// 	while (split[i] != NULL)
-// 	{
-// 		free(split[i]);
-// 		i++;
-// 	}
-// 	free(split);
-// }

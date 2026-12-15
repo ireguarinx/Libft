@@ -3,17 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:00:28 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/08 14:11:28 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:00:05 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <strings.h>
-#include <stdlib.h>
-
+#include "libft.h"
 void	ft_bzero(void *s, size_t n)
 {
 	size_t	i;
@@ -23,16 +20,7 @@ void	ft_bzero(void *s, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		aux_s[i] = '\0';
+		aux_s[i] = 0;
 		i++;
 	}
 }
-
-/*int main()
-{
-	char	buffer[4] = "HOLA";
-
-	ft_bzero(buffer+2, sizeof(buffer));
-	printf("%s", buffer);
-	return 0;
-}*/

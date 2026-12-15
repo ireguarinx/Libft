@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 12:53:24 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 13:34:40 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:44 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,11 +32,3 @@ void	ft_putnbr_fd(int n, int fd)
 	c = '0' + m;
 	write (fd, &c, 1);
 }
-
-// int main()
-// {
-// 	int nb = -26342;
-
-// 	ft_putnbr_fd(nb, 1);
-// 	return 0;
-// }

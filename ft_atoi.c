@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 09:30:31 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 13:26:13 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:01:22 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,10 +37,3 @@ int	ft_atoi(const char *str)
 	}
 	return (n * m);
 }
-
-// int main()
-// {
-// 	char str[] = "  +132";
-// 	printf("%d", ft_atoi(str));
-// 	return 0;
-// }

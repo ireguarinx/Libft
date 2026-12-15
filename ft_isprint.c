@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:10:42 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 10:57:36 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:01:53 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,11 +19,3 @@ int	ft_isprint(int c)
 	else
 		return (0);
 }
-
-/*int main()
-{
-	char c = '{';
-
-	printf("%d", ft_isprint(c));
-	return 0;
-}*/

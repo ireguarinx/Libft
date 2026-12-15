@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 15:58:18 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 13:49:01 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:01:58 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,10 +64,3 @@ char	*ft_itoa(int n)
 		return (NULL);
 	return (ft_writen(str, i, n));
 }
-
-// int main()
-// {
-// 	int n = 123;
-// 	printf("%s", ft_itoa(n));
-// 	return (0);
-// }

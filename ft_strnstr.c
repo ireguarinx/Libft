@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 07:59:06 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 13:45:51 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:35 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,17 +58,3 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 		return (&aux_big[0]);
 	return (loop(aux_big, aux_little, i, len));
 }
-
-// int main()
-// {
-// 	// char sentence [] = "me llamo Irene";
-// 	// char word [] = "llamo";
-
-// 	char haystack[30] = "aaabcabcd";
-// 	// char needle[10] = "aabc";
-// 	// char * empty = (char*)"";
-
-// 	// ft_putstr_fd(ft_strnstr(haystack, needle, -1), 1);
-// 	printf("\n%s", ft_strnstr(haystack, "cd", 8));
-// 	return 0;
-// }

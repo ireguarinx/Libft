@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:43:02 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/13 17:18:36 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:47 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,13 +36,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	}
 	return (str);
 }
-
-// int main()
-// {
-// 	char str[] = "viva Daddy Yankee";
-// 	char *result = ft_substr(str, 6, 5);
-
-// 	printf("%s", result);
-
-// 	return(0);
-// }

@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:17:00 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 15:26:44 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:22 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,16 +18,6 @@ size_t	ft_strlen(char const *s)
 
 	i = 0;
 	while (s[i] != '\0')
-	{
 		i++;
-	}
 	return (i);
 }
-
-/*int main()
-{
-	char str[] = "Hello World";
-
-	printf("%zu", ft_strlen(str));
-	return 0;
-}*/

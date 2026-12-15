@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/16 11:25:45 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 16:12:49 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:04 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,15 +33,3 @@ char	*ft_strdup(const char *s)
 	copy[j] = '\0';
 	return (copy);
 }
-
-// int main()
-// {
-//     char source[] = "GeeksForGeeks";
-
-//     char* target = ft_strdup(source); 
-
-//     printf("%s", target);
-// 	free(target);
-// 	target = NULL;
-//     return 0;
-// }

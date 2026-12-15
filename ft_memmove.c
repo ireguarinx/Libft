@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memmove.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:16:12 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/09 18:30:17 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:29 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,14 +25,3 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 		aux_dest[i] = aux_src[i];
 	return (dest);
 }
-
-/*int main()
- {
-	char	str[] = "obobs";
-
-	memmove(str+1, str, sizeof(char)*2);
-	printf("\nstr after memmove: %s", str);
-	char	str2[] = "obobs";
-	ft_memmove(str2+1, str2, sizeof(char)*2);
-	printf("\nstr after ft_memmove: %s", str2);
- }*/

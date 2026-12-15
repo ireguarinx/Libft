@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:10:41 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 21:08:09 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:38 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,3 @@ char	*ft_strrchr(const char *s, int c)
 	}
 	return (NULL);
 }
-
-/*int main()
-{
-	char s[] = "i'm tired";
-
-	printf( "%s", ft_strrchr(s, 'i'));
-	return (0);
-}*/

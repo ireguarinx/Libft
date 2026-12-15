@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 13:46:16 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 13:47:14 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:10 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,8 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	size_t	k;
 	char	*str;
 
+	if (!s1 || !s2)
+		return (NULL);
 	i = ft_strlen(s2);
 	j = ft_strlen(s1);
 	k = 0;
@@ -38,11 +40,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	str[k] = '\0';
 	return (str);
 }
-
-// int main()
-// {
-// 	char s1[] = "Daddy ";
-// 	char s2[] = "Yankee";
-// 	printf("%s", ft_strjoin(s1, s2));
-// 	return 0;
-// }

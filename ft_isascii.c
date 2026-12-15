@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:02:48 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 10:26:08 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:01:46 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,11 +20,3 @@ int	ft_isascii(int c)
 	else
 		return (0);
 }
-
-/*int main()
-{
-	char c = '2';
-
-	printf("%d", ft_isascii(c));
-	return (0);
-}*/

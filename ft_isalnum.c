@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 16:11:35 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 18:20:03 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:53:29 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,16 +20,3 @@ int	ft_isalnum(int c)
 	else
 		return (0);
 }
-
-/*int main()
-{
-	char a = 'A';
-	char b = 'a';
-	char c = '1';
-	char d = '-';
-
-	printf("%d", ft_isalnum(a));
-	printf("\n%d", ft_isalnum(b));
-	printf("\n%d", ft_isalnum(c));
-	printf("\n%d", ft_isalnum(d));
-}*/

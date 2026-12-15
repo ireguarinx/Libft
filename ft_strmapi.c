@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 16:55:46 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 15:27:39 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:25 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,19 @@
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	int		i;
-	char	*copy;
-	int		len;
-	char	*new;
+	int				i;
+	char			*copy;
+	unsigned int	len;
+	char			*new;
 
 	i = 0;
+	if (!s || !f)
+		return(NULL);
 	copy = (char *)s;
 	len = ft_strlen(copy);
 	new = malloc(sizeof(char) * (len + 1));
+	if (!new)
+		return (NULL);
 	while (s[i] != '\0')
 	{
 		new[i] = f(i, copy[i]);
@@ -31,18 +35,3 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	new[i] = '\0';
 	return (new);
 }
-
-// char test (unsigned int a, char b)
-// {
-// 	char c = b + a;
-// 	return(c);
-// }
-
-// int main()
-// {
-// 	char string[] = "Hello World";
-
-// 	printf("%s", ft_strmapi(string, test));
-
-// 	return 0;
-// }

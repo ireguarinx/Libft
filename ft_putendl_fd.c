@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putendl_fd.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: iguarino <iguarino@student.42.com>         +#+  +:+       +#+        */
+/*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 12:49:47 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/08 14:24:39 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:40 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,10 +20,3 @@ void	ft_putendl_fd(char *s, int fd)
 	write(fd, s, len);
 	write(fd, "\n", 1);
 }
-
-// int main()
-// {
-// 	char s[] = "Hello World";
-// 	ft_putendl_fd(s, 1);
-// 	return 0;
-// }

@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 12:56:22 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/04 11:50:26 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:03:54 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,10 +18,3 @@ int	ft_toupper(int c)
 		c = c - 32;
 	return (c);
 }
-/*int main()
-{
-	char a = 'a';
-	char A = ft_toupper(a);
-
-	printf("%c", A);
-}*/

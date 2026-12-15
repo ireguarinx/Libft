@@ -6,7 +6,7 @@
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 15:30:39 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/12 18:05:39 by iguarino         ###   ########.fr       */
+/*   Updated: 2026/12/14 19:02:17 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,16 +29,3 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-
-/*int main()
-{
-	int test[] = {10, 20, 30};
-	char test2[]  = "Hello World";
-	
-	printf("%p", memchr(test, 20, sizeof(int)*3));
-	printf("\n%p", memchr(test2, 'W', sizeof(char)*11));
-
-	printf("\n%p", ft_memchr(test, 20, sizeof(int)*3));
-	printf("\n%p", ft_memchr(test2, 'W', sizeof(char)*11));
-	return (0);
-}*/
