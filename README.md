@@ -495,7 +495,7 @@ typedef struct s_list
 
 - Páginas del manual de Unix/Linux: `man 3 <función>` (por ejemplo `man 3 strlcpy`, `man 3 memmove`).
 - [Norma de 42 (Norminette)](https://github.com/42School/norminette)
-- [cw3schools](https://www.w3schools.com)
+- [w3schools](https://www.w3schools.com)
 - [GNU Make Manual](https://www.gnu.org/software/make/manual/make.html)
 - [Beej's Guide to C Programming](https://beej.us/guide/bgc/)
 
