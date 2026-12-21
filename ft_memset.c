@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 10:25:23 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/14 19:02:33 by iguarino         ###   ########.fr       */
+/*   Created: 2026/12/19 12:11:35 by iguarino          #+#    #+#             */
+/*   Updated: 2026/12/20 21:11:26 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,15 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	unsigned char	*aux_s;
+	unsigned char	*auxs;
 	size_t			i;
 
+	auxs = (unsigned char *)s;
 	i = 0;
-	aux_s = (unsigned char *)s;
 	while (i < n)
 	{
-		aux_s[i] = c;
+		auxs[i] = c;
 		i++;
 	}
-	return (s);
+	return (auxs);
 }
