@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: iguarino <iguarino@student.42malaga.com    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/20 21:12:46 by iguarino          #+#    #+#             */
-/*   Updated: 2026/12/20 21:13:20 by iguarino         ###   ########.fr       */
+/*   Created: 2026/11/10 12:00:28 by iguarino          #+#    #+#             */
+/*   Updated: 2026/12/15 18:20:55 by iguarino         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,14 @@
 
 void	ft_bzero(void *s, size_t n)
 {
-	ft_memset(s, '\0', n);
+	size_t	i;
+	char	*aux_s;
+
+	aux_s = (char *)s;
+	i = 0;
+	while (i < n)
+	{
+		aux_s[i] = 0;
+		i++;
+	}
 }
